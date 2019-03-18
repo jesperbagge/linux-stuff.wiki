@@ -1,7 +1,7 @@
 # Setting up a firewall
 A simple and straightforward firewall solution is `ufw`. (Uncomplicated Fire Wall)
 
-`suda apt install ufw`
+`sudo apt install ufw`
 
 ### Enable it
 
