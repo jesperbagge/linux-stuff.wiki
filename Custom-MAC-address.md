@@ -1,3 +1,5 @@
+# Spoofing the eth0 MAC address
+
 Edit the file `/boot/cmdline.txt`
 
 Add the following code to the end of the existing line
