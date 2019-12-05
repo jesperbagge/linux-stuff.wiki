@@ -11,7 +11,7 @@ The file ending with `.pub` (for public) should be copied to the server. The oth
 ## Add public key to host
 Adding a public key to a host can be done either with the command
 
-`ssh-copy-id -s ~/.ssh/name-of-your-key user@host`
+`ssh-copy-id -i ~/.ssh/name-of-your-key user@host`
 
 or by manually copying the `.pub` file using SFTP from the client to the host.
 
