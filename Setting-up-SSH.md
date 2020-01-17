@@ -28,15 +28,21 @@ Create a config file for ssh
 
 `touch ~/.ssh/config`
 
+
 Add the following block for every server you frequently use keys to connect to
 
 ```
-Host <arbitrary server name>
+Host <arbitrary-name>
     HostName         <FQDN or IP>
     Port             <Port number>
     User             <User on remote server>
     IdentityFile     <~/.ssh/secret-key-file>
 ```
+
+
+Use the configuration like:
+
+`ssh <arbitrary-name>`
 
 ## Securing the server
 Finally, we need to disable password logins.
