@@ -23,6 +23,21 @@ and ensure that `authorized_keys` have the correct permissions using
 
 `sudo chmod 644 ~/.ssh/authorized_keys`
 
+## Managing multiple ssh-keys easy as pie
+Create a config file for ssh
+
+`touch ~/.ssh/config`
+
+Add the following block for every server you frequently use keys to connect to
+
+```
+Host <arbitrary server name>
+    HostName         <FQDN or IP>
+    Port             <Port number>
+    User             <User on remote server>
+    IdentityFile     <~/.ssh/secret-key-file>
+```
+
 ## Securing the server
 Finally, we need to disable password logins.
 
